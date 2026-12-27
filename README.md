@@ -65,7 +65,7 @@ python3 port.py /tmp/games.txt /tmp/predictions.csv
 accuracy 9382/23005 = 40.8% (random play would be 33.3%)
 ```
 
-You will likely play differently online than in person, so your own results may vary.
+You will likely play differently online than in person, so your own results may vary. 
 
 ## Project structure
 
